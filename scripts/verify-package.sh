@@ -26,7 +26,10 @@ for folder in "$stage/zip" "$mount"; do
     test "$(/usr/libexec/PlistBuddy -c 'Print CFBundleIdentifier' "$plist")" = local.second-monitor.DisplayDrift
     test -s "$app/Contents/Resources/DisplayDrift.icns"
     test -s "$app/Contents/Resources/Protection.metal"
-    lipo -verify_arch arm64 x86_64 "$app/Contents/MacOS/DisplayDrift"
+    case "$(lipo -archs "$app/Contents/MacOS/DisplayDrift")" in
+        "arm64 x86_64"|"x86_64 arm64") ;;
+        *) echo "Expected arm64 and x86_64 in $app" >&2; exit 1 ;;
+    esac
 done
 diff -qr "$mount/DisplayDrift.app/Contents" "$stage/zip/DisplayDrift.app/Contents"
 cd "$dir"
