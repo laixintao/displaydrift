@@ -2,16 +2,27 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
-  <key>CFBundleIdentifier</key><string>local.second-monitor.DisplayDrift</string>
-  <key>CFBundleName</key><string>DisplayDrift</string>
-  <key>CFBundleDisplayName</key><string>副屏保护</string>
-  <key>CFBundleExecutable</key><string>DisplayDrift</string>
-  <key>CFBundlePackageType</key><string>APPL</string>
-  <key>CFBundleVersion</key><string>3</string>
-  <key>CFBundleShortVersionString</key><string>1.0.0</string>
-  <key>LSMinimumSystemVersion</key><string>14.2</string>
-  <key>CFBundleIconFile</key><string>DisplayDrift.icns</string>
-  <key>NSHighResolutionCapable</key><true/>
-  <key>NSScreenCaptureUsageDescription</key><string>在 DELL U2720Q 上实时重绘窗口，让静止内容缓慢移动以减轻残影。</string>
+	<key>CFBundleIdentifier</key>
+	<string>local.second-monitor.DisplayDrift</string>
+	<key>CFBundleName</key>
+	<string>DisplayDrift</string>
+	<key>CFBundleDisplayName</key>
+	<string>副屏保护</string>
+	<key>CFBundleExecutable</key>
+	<string>DisplayDrift</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleVersion</key>
+	<string>4</string>
+	<key>CFBundleShortVersionString</key>
+	<string>1.0.1</string>
+	<key>LSMinimumSystemVersion</key>
+	<string>14.2</string>
+	<key>CFBundleIconFile</key>
+	<string>DisplayDrift.icns</string>
+	<key>NSHighResolutionCapable</key>
+	<true/>
+	<key>NSScreenCaptureUsageDescription</key>
+	<string>在 DELL U2720Q 上实时重绘窗口，让静止内容缓慢移动以减轻残影。</string>
 </dict>
 </plist>
